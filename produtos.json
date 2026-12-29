@@ -1,5 +1,5 @@
 {
- "atualizado": 1798579317321,
+ "atualizado": 1798579325208,
  "categorias": [
   "Política",
   "Calendário"
@@ -24,16 +24,6 @@
    "selo": "novo",
    "foto": "fotos/CAL-001-1794679554337.webp",
    "criado": 1794675751309
-  },
-  "CAN-061": {
-   "titulo": "Canecas Natalinas",
-   "cat": "Coleção Natal",
-   "preco": 50,
-   "precoTexto": "",
-   "desc": "Personalização conforme arte, nome, foto ou tema escolhido.",
-   "selo": "novo",
-   "foto": "fotos/CAN-061-1794676384999.webp",
-   "criado": 1794676387462
   }
  },
  "removidos": [
@@ -41,6 +31,7 @@
   "PRO-001",
   "GRI-001",
   "BOL-001",
-  "BODY-002"
+  "BODY-002",
+  "CAN-061"
  ]
 }
